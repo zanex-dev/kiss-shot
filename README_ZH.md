@@ -12,7 +12,7 @@
   <a href="#3-运行完整安全验证测试套件"><img src="https://img.shields.io/badge/tests-25%2F25%20passing-brightgreen" alt="CI" /></a>
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/version-v1.3.0-be123c" alt="Version v1.3.0" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-e11d48.svg" alt="License: PolyForm Noncommercial 1.0.0" /></a>
-  <a href="pyproject.toml"><img src="https://img.shields.io/badge/python-3.10%2B-3776AB.svg" alt="Python 3.10+" /></a>
+  <a href="pyproject.toml"><img src="https://img.shields.io/badge/python-3.15%2B-3776AB.svg" alt="Python 3.15+" /></a>
   <img src="https://img.shields.io/badge/codename-Kiss--Shot%20(%E5%A7%AC%E4%B8%9D%E7%A7%80%E5%BF%92)-9f1239" alt="Codename" />
 </p>
 
