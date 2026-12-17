@@ -9,7 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="#验证与测试套件"><img src="https://img.shields.io/badge/tests-25%2F25%20passing-brightgreen" alt="CI" /></a>
+  <a href="https://github.com/zanex-dev/kiss-shot/actions/workflows/ci.yml"><img src="https://github.com/zanex-dev/kiss-shot/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+  <a href="#验证与测试套件"><img src="https://img.shields.io/badge/tests-25%2F25%20passing-brightgreen" alt="Tests 25/25 passing" /></a>
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/version-v1.3.0-be123c" alt="Version v1.3.0" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-e11d48.svg" alt="License: PolyForm Noncommercial 1.0.0" /></a>
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/python-3.15%2B-3776AB.svg" alt="Python 3.15+" /></a>

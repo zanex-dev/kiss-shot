@@ -6,6 +6,15 @@
 
 日志格式遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本号遵循 [语义化版本 2.0.0 (SemVer)](https://semver.org/lang/zh-CN/)。
 
+## [Unreleased]
+
+### 变更与升级
+- **运行基线与 CI（`pyproject.toml`、`.github/workflows/ci.yml`）**：将最低 Python 运行基线升级至 `>=3.15`，GitHub Actions 工作流统一升至 `@v7`，并补充 `workflow_dispatch` 手动触发入口。
+- **许可证与包元数据（`LICENSE`、`pyproject.toml`）**：仓库许可证切换为 [PolyForm Noncommercial License 1.0.0](./LICENSE)，同步规范 `zanex-dev` 署名与 PEP 639 元数据字段。
+
+### 文档
+- 重构双语 `README.md` / `README_ZH.md`，补充白话导读与分层技术指引，并接入实时 GitHub Actions CI 徽章。
+
 ## [1.3.0] - 2026-11-21 — 事务级密文队列 v2、本地加密任务账本与供应链深度加固
 
 ### 新增

@@ -6,6 +6,15 @@ All notable changes to **`kiss-shot`** will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+- **Runtime Baseline & CI (`pyproject.toml`, `.github/workflows/ci.yml`)**: Upgraded the Python baseline to `>=3.15`, updated GitHub Actions workflows to `@v7`, and added `workflow_dispatch` triggers.
+- **License & Metadata (`LICENSE`, `pyproject.toml`)**: Switched the repository license to [PolyForm Noncommercial License 1.0.0](./LICENSE) with canonical `zanex-dev` attribution and PEP 639 package metadata.
+
+### Documentation
+- Aligned bilingual `README.md` / `README_ZH.md` with a plain-language introduction, layered technical guide, and live GitHub Actions CI badges.
+
 ## [1.3.0] - 2026-11-21 — Transactional Ciphertext Queue v2, Encrypted Job Ledger & Supply-Chain Hardening
 
 ### Added
